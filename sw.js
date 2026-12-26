@@ -1,6 +1,6 @@
 /* NEEDU+ only. Never clear other applications' caches or storage. */
 const CACHE_PREFIX = 'needu-plus-pwa:';
-const CACHE_NAME = CACHE_PREFIX + 'v0.15';
+const CACHE_NAME = CACHE_PREFIX + 'v0.16';
 const ROOT = new URL(self.registration.scope);
 const APP = new URL('index.html',ROOT).href;
 const FILES = ['index.html','manifest.webmanifest','manifest.webmanifest?v=10','icon-180.png','icon-180.png?v=10','icon-192.png','icon-192.png?v=10','icon-512.png','icon-512.png?v=10','icon-maskable-512.png','icon-maskable-512.png?v=10'].map(p=>new URL(p,ROOT).href);
